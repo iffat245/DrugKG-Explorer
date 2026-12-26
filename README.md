@@ -2,7 +2,7 @@
 
 Explainable drug repurposing with knowledge graphs.
 
-- Results page (always on): https://iffat245.github.io/DrugKG-Explorer/
+- Results page: https://iffat245.github.io/DrugKG-Explorer/
 - Interactive app: https://drugkg-explorer-kdnhbrgrczsuxcezhbiybs.streamlit.app
 
 Drug repurposing means finding new uses for drugs that already exist. This project suggests candidate drugs for a disease, using rheumatoid arthritis as the main example, and shows the genes and pathways behind each suggestion. The suggestions are research hypotheses, not medical advice.
