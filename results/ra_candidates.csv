@@ -1,0 +1,31 @@
+compound_id,drug,score,overall_rank,known_status
+Compound::DB00444,Teniposide,-6.933773994445801,11,new
+Compound::DB00250,Dapsone,-6.951160430908203,12,new
+Compound::DB00544,Fluorouracil,-6.97504186630249,14,new
+Compound::DB00523,Alitretinoin,-7.005154132843018,15,new
+Compound::DB00244,Mesalazine,-7.012692451477051,16,new
+Compound::DB01024,Mycophenolic acid,-7.036654949188232,17,new
+Compound::DB00755,Tretinoin,-7.041531562805176,18,new
+Compound::DB00773,Etoposide,-7.0570244789123535,19,new
+Compound::DB01394,Colchicine,-7.085834503173828,21,new
+Compound::DB04868,Nilotinib,-7.0878119468688965,22,new
+Compound::DB00441,Gemcitabine,-7.088287353515625,23,new
+Compound::DB00982,Isotretinoin,-7.126204967498779,24,new
+Compound::DB00471,Montelukast,-7.13162088394165,25,new
+Compound::DB01229,Paclitaxel,-7.145227909088135,26,new
+Compound::DB00619,Imatinib,-7.148995399475098,27,new
+Compound::DB00150,L-Tryptophan,-7.154139995574951,28,new
+Compound::DB01222,Budesonide,-7.175006866455078,29,new
+Compound::DB08877,Ruxolitinib,-7.200083255767822,31,new
+Compound::DB01042,Melphalan,-7.200225830078125,32,new
+Compound::DB00783,Estradiol,-7.208773136138916,33,new
+Compound::DB00518,Albendazole,-7.211184501647949,35,new
+Compound::DB01254,Dasatinib,-7.219979763031006,36,new
+Compound::DB00584,Enalapril,-7.224292755126953,37,new
+Compound::DB01023,Felodipine,-7.230109691619873,38,new
+Compound::DB00136,Calcitriol,-7.233860015869141,39,new
+Compound::DB00242,Cladribine,-7.239255428314209,40,new
+Compound::DB00643,Mebendazole,-7.242997646331787,41,new
+Compound::DB00206,Reserpine,-7.245506286621094,42,new
+Compound::DB00401,Nisoldipine,-7.2464823722839355,43,new
+Compound::DB00688,Mycophenolate mofetil,-7.246823310852051,44,new
